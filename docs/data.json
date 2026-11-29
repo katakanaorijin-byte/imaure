@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:19:36.972757+09:00",
+ "generated_at": "2026-11-29T21:19:05.969087+09:00",
  "demo": false,
  "site_name": "予約開始レーダー",
  "site_url": "https://katakanaorijin-byte.github.io/imaure/",
@@ -178,7 +178,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hankuroom/cabinet/13532185/imgrc0149614548.jpg?_ex=300x300",
      "shop": "hankuroom 楽天市場店",
-     "hot": false
+     "hot": true
     },
     {
      "name": "2026年8月22日発売 予約 レビュー特典あり BOX ONE PIECEカードゲーム 世界最強の戦士 OP-17 24パック入り　ボックス　ワンピース バンダイ BANDAI",
@@ -188,7 +188,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/andmoa/cabinet/13484271/imgrc0367874222.jpg?_ex=300x300",
      "shop": "and moa",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【新品予約販売】【OP-18】ONE PIECEカードゲーム 神の支配【BOX】パックJAN ：4582770067187",
@@ -228,7 +228,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hankuroom/cabinet/13532185/imgrc0154875715.jpg?_ex=300x300",
      "shop": "hankuroom 楽天市場店",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ バロックワークス ST-38 BANDAI バンダイ ボックス BOX",
@@ -238,7 +238,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/laffeystore/cabinet/13661047/imgrc0120608250.jpg?_ex=300x300",
      "shop": "LaffeyStore",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ バロックワークス ST-38 BANDAI バンダイ ボックス BOX",
@@ -248,7 +248,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/andmoa/cabinet/13484271/imgrc0380899622.jpg?_ex=300x300",
      "shop": "and moa",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ バロックワークス ST-38 BANDAI バンダイ ボックス BOX",
@@ -258,7 +258,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hankuroom/cabinet/13532185/imgrc0154875714.jpg?_ex=300x300",
      "shop": "hankuroom 楽天市場店",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ バロックワークス ST-38 BANDAI バンダイ ボックス BOX",
@@ -268,7 +268,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/toysbox2nd/cabinet/13442309/imgrc0134865212.jpg?_ex=300x300",
      "shop": "ソフィアゲート",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち ST-37 BANDAI バンダイ ボックス BOX",
@@ -278,7 +278,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/andmoa/cabinet/13484271/imgrc0380899624.jpg?_ex=300x300",
      "shop": "and moa",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち ST-37 BANDAI バンダイ ボックス BOX",
@@ -288,7 +288,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/laffeystore/cabinet/13661047/imgrc0120608251.jpg?_ex=300x300",
      "shop": "LaffeyStore",
-     "hot": false
+     "hot": true
     },
     {
      "name": "26年12月19日発売 予約 ONE PIECEカードゲーム スタートデッキ 砂漠の王女と海賊たち ST-37 BANDAI バンダイ ボックス BOX",
@@ -298,7 +298,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/toysbox2nd/cabinet/13442309/imgrc0134865213.jpg?_ex=300x300",
      "shop": "ソフィアゲート",
-     "hot": false
+     "hot": true
     }
    ]
   },
@@ -307,8 +307,18 @@
    "icon": "🎴",
    "tag": "#遊戯王",
    "slug": "yugioh",
-   "new_count": 0,
+   "new_count": 1,
    "items": [
+    {
+     "name": "遊戯王 THE DARK SIDE OF DIMENSIONS [予約/新品BOX] 遊戯王 THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX Yu-GI-Oh! CG2152_S [2026年12月19日発売] 発売日より順次出荷 新品 未開封 BOX オーバーフレームカード 劇場版 オベリスクの巨神兵 ガンドラX",
+     "price": 8300,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00spaxn.kgodaf3f.g00spaxn.kgodb78f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbell-world%2Fcg2152_s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbell-world%2Fi%2F10002684%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bell-world/cabinet/1/disney/14286730/imgrc0346067418.jpg?_ex=300x300",
+     "shop": "BELL WORLD",
+     "hot": false
+    },
     {
      "name": "【1カートン】 ヴァイスシュヴァルツ ブースターパック 東方Project ～ Black and White Lotus Land. 12BOX入り ｜【再販予約 2026/12月上旬頃】入荷次第出荷｜ 未開封 カートン ブシロード WS トレカ トレーディングカード",
      "price": 64000,
@@ -438,16 +448,6 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/laffeystore/cabinet/goq007/9002_1.jpg?_ex=300x300",
      "shop": "LaffeyStore",
      "hot": false
-    },
-    {
-     "name": "27年1月23日発売 予約 カートン 遊戯王OCG デュエルモンスターズ PRIDE AND SOUL BOX プライドアンドソウル",
-     "price": 225000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7dxn.kgodaa95.g00u7dxn.kgodb18a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoysbox2nd%2Fcardcartn-y-020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftoysbox2nd%2Fi%2F10017051%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/toysbox2nd/cabinet/goq010/9003_1.jpg?_ex=300x300",
-     "shop": "ソフィアゲート",
-     "hot": false
     }
    ]
   },
@@ -456,67 +456,27 @@
    "icon": "🎎",
    "tag": "#フィギュア",
    "slug": "figure",
-   "new_count": 6,
+   "new_count": 1,
    "items": [
     {
-     "name": "【12/5予約締切】【予約】 ピーエルエム じおらまんしょん200 ライブステージGREEN フィギュア 【2027年3月発売予定】",
-     "price": 3648,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097393%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10040956%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
+     "name": "きゃらごん 桃源暗鬼 全5種セット【2026年12月予約】",
+     "price": 8580,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1tqn.kgoda906.g00u1tqn.kgodb641/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmirakikaku%2F2612056%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmirakikaku%2Fi%2F10028794%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
      "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/b93d464535dabba2.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mirakikaku/cabinet/guideline/reservefigure.jpg?_ex=300x300",
+     "shop": "アミュームショップ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "ポケモンセンター ルナアーラ フィギュア ムーン予約特典",
+     "price": 100560,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uzbcn.kgoda861.g00uzbcn.kgodb19e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodsgarden%2Fgarden-074vbxnh1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodsgarden%2Fi%2F10007940%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/goodsgarden/cabinet/goodpic/systempic037/b074vbxnh1-00.jpg?_ex=300x300",
+     "shop": "goodsgarden",
      "hot": false
-    },
-    {
-     "name": "【12/5予約締切】【予約】 ピーエルエム じおらまんしょん200 崖 フィギュア 【2027年3月発売予定】",
-     "price": 3648,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097392%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10040955%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/449bb60a227443f3.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "【予約受付中】HG ゴジラ-0.0 全4種コンプリートセット GODZILLA ゴジラ2026 ゴジラ2001 魏怒羅 ギドラ ガルガル 怪獣 フィギュア ハイグレード 置き物 HGシリーズ グッズ カプセルトイ バンダイ ガシャポン ガチャガチャ",
-     "price": 5260,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nyn.kgodac50.g00u7nyn.kgodb4a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmltrading%2F4582770071634%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmltrading%2Fi%2F10001488%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smltrading/cabinet/gacha8/hg-godzilla00-main.jpg?_ex=300x300",
-     "shop": "SMLトレーディング 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【12/5予約締切】【予約】 KADOKAWA 電撃文庫『ストライク・ザ・ブラッド』原作15周年記念 アクリルフィギュアセット グッズ 【2027年2月発売予定】",
-     "price": 4781,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000095065%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10038486%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年2月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_105/f88fbdd839983b3f.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約受付中】ジョジョの奇妙な冒険 カプセルフィギュアコレクション08 全4種コンプリートセット ジョジョ スティール・ボール・ラン ジョニィ・ジョースター ジャイロ・ツェペリ ディエゴ・ブランドー スローダンサー フィギュア バンダイ ガシャポン ガチャガチャ",
-     "price": 7960,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nyn.kgodac50.g00u7nyn.kgodb4a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmltrading%2F4582770068917%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmltrading%2Fi%2F10001487%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smltrading/cabinet/gacha8/jojo-capfig08-main.jpg?_ex=300x300",
-     "shop": "SMLトレーディング 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約受付中】capsule flockies グレムリン 全4種コンプリートセット ギズモ GREMLINS カプセルフロッキーズ フロッキー ふわふわ フィギュア ミニフィギュア 置物 インテリア グッズ バンダイ ガシャポン ガチャガチャ カプセルトイ",
-     "price": 8460,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nyn.kgodac50.g00u7nyn.kgodb4a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmltrading%2F4582769810299%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmltrading%2Fi%2F10001486%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smltrading/cabinet/gacha8/flockies-grem-main.jpg?_ex=300x300",
-     "shop": "SMLトレーディング 楽天市場店",
-     "hot": true
     },
     {
      "name": "送料無料◆メディコス・エンタテインメント 『お兄ちゃんはおしまい！』 Re▼Dress 緒山まひろ 〜大人な下着に挑戦！〜 1/4スケール フィギュア 【6月予約】",
@@ -560,22 +520,12 @@
     },
     {
      "name": "【予約受付中】超かぐや姫！ まちぼうけ 全4種コンプリートセット COSMIC PRINCESS KAGUYA! かぐや 酒寄彩葉 月見ヤチヨ グッズ ミニフィギュア フィギュア 置き物 マスコット MACHIBOKE バンダイ ガシャポン ガチャガチャ",
-     "price": 5910,
+     "price": 5890,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nyn.kgodac50.g00u7nyn.kgodb4a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmltrading%2F4582770098730%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmltrading%2Fi%2F10001461%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smltrading/cabinet/gacha9/kaguya-machi-main.jpg?_ex=300x300",
      "shop": "SMLトレーディング 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 ベルファイン TVアニメ「その着せ替え人形は恋をする」Season 2 喜多川海夢 十六夜ありさVer. フィギュア 【2027年2月発売予定】",
-     "price": 27645,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000094708%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10038129%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年2月",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_104/d14d3e394776b97f.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
      "hot": true
     },
     {
@@ -589,13 +539,63 @@
      "hot": true
     },
     {
-     "name": "【予約受付中】名探偵コナン ぎゅーこっと2 全5種コンプリートセット Gyu-cot ぎゅーこっと グッズ 工藤新一 毛利蘭 灰原哀 宮野明美 諸伏高明 諸伏景光 赤井秀一 世良真純 萩原千速 萩原研二 ミニフィギュア 置き物 マスコット バンダイ ガシャポン ガチャガチャ",
-     "price": 5780,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nyn.kgodac50.g00u7nyn.kgodb4a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmltrading%2F4582770054187%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmltrading%2Fi%2F10001457%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "name": "【DID】XJ80038 1/12 Palm Hero Japan Samurai Series5-Ii Naomasa 戦国武将 侍 井伊直政 1/12スケールアクションフィギュア《予約2027年3月》",
+     "price": 19800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r2qan.kgoda70b.g00r2qan.kgodb76b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fuchusen%2Fdid_xj80038%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fuchusen%2Fi%2F10006820%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
      "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smltrading/cabinet/gacha9/conan-gyu2-main.jpg?_ex=300x300",
-     "shop": "SMLトレーディング 楽天市場店",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/uchusen/cabinet/did_img/imgrc0105500044.jpg?_ex=300x300",
+     "shop": "宇宙船 TOYS&FIGURES 楽天市場店",
+     "hot": false
+    },
+    {
+     "name": "【予約】 アリスグリント 1/7スケールフィギュア 天使☆騒々 RE-BOOT!「小雲雀来海」 【2027年7月発売予定】",
+     "price": 34123,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000092164%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10035616%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "2027年7月",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_98/cf9d3da27904cc4d.jpg?_ex=300x300",
+     "shop": "セプライ 楽天市場店",
+     "hot": false
+    },
+    {
+     "name": "ドラゴンボール ワールドコレクタブルフィギュア 少年期編11 全5種セット【2027年4月予約】",
+     "price": 8580,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1tqn.kgoda906.g00u1tqn.kgodb641/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmirakikaku%2F2704001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmirakikaku%2Fi%2F10030062%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mirakikaku/cabinet/guideline/reservefigure.jpg?_ex=300x300",
+     "shop": "アミュームショップ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "送料無料◆コトブキヤ 『学園アイドルマスター』 秦谷美鈴-ツキノカメ- 1/7スケールフィギュア 【1月予約】",
+     "price": 21800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5m4n.kgoda2e7.g00q5m4n.kgodbc25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdigitamin%2Fyf184541%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdigitamin%2Fi%2F10332859%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/186000/yf184541.jpg?_ex=300x300",
+     "shop": "でじたみん 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "送料無料◆コトブキヤ 『軌跡シリーズ』 フィー・クラウゼル 1/8スケールフィギュア 再販 【1月予約】",
+     "price": 17480,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5m4n.kgoda2e7.g00q5m4n.kgodbc25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdigitamin%2Fyf184542%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdigitamin%2Fi%2F10332861%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/186000/yf184542.jpg?_ex=300x300",
+     "shop": "でじたみん 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "送料無料◆コトブキヤ 『無職転生III 〜異世界行ったら本気だす〜』 シルフィエット＆ルーシー 1/7スケールフィギュア 【1月予約】",
+     "price": 22800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5m4n.kgoda2e7.g00q5m4n.kgodbc25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdigitamin%2Fyf184540%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdigitamin%2Fi%2F10332862%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/186000/yf184540.jpg?_ex=300x300",
+     "shop": "でじたみん 楽天市場店",
      "hot": true
     }
    ]
@@ -605,8 +605,98 @@
    "icon": "🪆",
    "tag": "#ねんどろいど",
    "slug": "nendoroid",
-   "new_count": 2,
+   "new_count": 11,
    "items": [
+    {
+     "name": "ねんどろいど アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』 ディエゴ・ブランドー メディコス・エンタテインメント【8月予約】",
+     "price": 6700,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003883%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129160172.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "ねんどろいど アニメ『スティール・ボール・ラン ジョジョの奇妙な冒険』 ディエゴ・ブランドー DX メディコス・エンタテインメント【8月予約】",
+     "price": 8300,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003878%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129158614.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "ねんどろいどさぷらいず 重音テトコレクション 6個入りBOX グッドスマイルカンパニー【6月予約】",
+     "price": 10300,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003879%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129158386.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販 ねんどろいどさぷらいず ハイキュー！！全国大会編 8個入りBOX オランジュ・ルージュ【6月予約】",
+     "price": 13800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003880%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129158082.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "ねんどろいど 超かぐや姫！ 月見ヤチヨ グッドスマイルカンパニー【5月予約】",
+     "price": 7600,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003876%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129157385.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "ねんどろいど 超かぐや姫！ 酒寄彩葉 グッドスマイルカンパニー【5月予約】",
+     "price": 7600,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003875%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129157294.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "ねんどろいど 超かぐや姫！ かぐや グッドスマイルカンパニー【5月予約】",
+     "price": 7600,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003874%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129157191.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販 figma Demon’s Souls(PS5) フリューテッドアーマー(PS5) グッドスマイルカンパニー【7月予約】",
+     "price": 14500,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r016%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003882%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129157769.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "figma TRIGUN STARGAZE ヴァッシュ・ザ・スタンピード STAMPEDE ver. グッドスマイルカンパニー【8月予約】",
+     "price": 11500,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003877%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129157653.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
     {
      "name": "figma ナナチ [メイドインアビス 烈日の黄金郷] 697 塗装済み可動フィギュア【予約】",
      "price": 12159,
@@ -656,96 +746,6 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/pb/2026/482/figure-212042.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
-    },
-    {
-     "name": "『鬼滅の刃』figma 猗窩座　塗装済み可動フィギュア〔フリーイング〕（250912予約開始）",
-     "price": 9800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r6txn.kgoda06e.g00r6txn.kgodb801/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyellowsubmarine%2F4570001514524%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyellowsubmarine%2Fi%2F10183581%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yellowsubmarine/cabinet/toyhero9/4570001510663.jpg?_ex=300x300",
-     "shop": "イエローサブマリン楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "figma フリューテッドアーマー（PS5） [Demon’s Souls]【再販】 塗装済み可動フィギュア【予約】",
-     "price": 14773,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r2din.kgoda8a0.g00r2din.kgodb3dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fguruguru-ds%2F4570232599116%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fguruguru-ds%2Fi%2F13520261%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/guruguru-ds/cabinet/116/4570232599116.jpg?_ex=300x300",
-     "shop": "ポプカル 楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "figma ヴァッシュ・ザ・スタンピード STAMPEDE ver. [TRIGUN STARGAZE] 塗装済み可動フィギュア【予約】",
-     "price": 11268,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r2din.kgoda8a0.g00r2din.kgodb3dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fguruguru-ds%2F4570232596733%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fguruguru-ds%2Fi%2F13520250%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/guruguru-ds/cabinet/733/4570232596733.jpg?_ex=300x300",
-     "shop": "ポプカル 楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "figma フリューテッドアーマー（PS5） [Demon’s Souls]【再販】 塗装済み可動フィギュア【予約】",
-     "price": 14221,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pvcan.kgoda2aa.g00pvcan.kgodb575/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fguruguru2%2F4570232599116%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fguruguru2%2Fi%2F14301914%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/guruguru2/cabinet/116/4570232599116.jpg?_ex=300x300",
-     "shop": "ぐるぐる王国 楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "figma ヴァッシュ・ザ・スタンピード STAMPEDE ver. [TRIGUN STARGAZE] 塗装済み可動フィギュア【予約】",
-     "price": 10679,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pvcan.kgoda2aa.g00pvcan.kgodb575/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fguruguru2%2F4570232596733%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fguruguru2%2Fi%2F14301906%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/guruguru2/cabinet/733/4570232596733.jpg?_ex=300x300",
-     "shop": "ぐるぐる王国 楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "figma Demon’s Souls(PS5) フリューテッドアーマー(PS5)（再販）[グッドスマイルカンパニー]《07月予約》",
-     "price": 14220,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ffigure-212050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13171503%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/pb/2026/482/figure-212050.jpg?_ex=300x300",
-     "shop": "あみあみ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "figma TRIGUN STARGAZE ヴァッシュ・ザ・スタンピード STAMPEDE ver.[グッドスマイルカンパニー]《08月予約》",
-     "price": 10620,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ffigure-212049%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13171498%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/pb/2026/482/figure-212049.jpg?_ex=300x300",
-     "shop": "あみあみ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "送料無料◆再販 グッドスマイルカンパニー 『Demon's Souls(PS5)』 figma フリューテッドアーマー(PS5) 完成品可動フィギュア 【7月予約】",
-     "price": 14100,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00q5m4n.kgoda2e7.g00q5m4n.kgodbc25/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdigitamin%2Fyf210965%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdigitamin%2Fi%2F10358634%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/212000/yf210965.jpg?_ex=300x300",
-     "shop": "でじたみん 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "figma 岡田ユリコ（電波人間タックルVer.） [東島丹三郎は仮面ライダーになりたい] 塗装済み可動フィギュア【予約】",
-     "price": 12159,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00r2din.kgoda8a0.g00r2din.kgodb3dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fguruguru-ds%2F4570232589933%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fguruguru-ds%2Fi%2F13469955%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/guruguru-ds/cabinet/933/4570232589933.jpg?_ex=300x300",
-     "shop": "ポプカル 楽天市場店",
-     "hot": false
     }
    ]
   },
@@ -754,8 +754,28 @@
    "icon": "🤖",
    "tag": "#ガンプラ",
    "slug": "gunpla",
-   "new_count": 13,
+   "new_count": 4,
    "items": [
+    {
+     "name": "全5種コンプリートセット 機動戦士ガンダム MOBILE SUIT ENSEMBLE 15 バンダイ 予約商品",
+     "price": 6100,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uzbcn.kgoda861.g00uzbcn.kgodb19e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodsgarden%2Fgarden-08hy51rph%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodsgarden%2Fi%2F10011038%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/goodsgarden/cabinet/goodpic/systempic051/b08hy51rph-00.jpg?_ex=300x300",
+     "shop": "goodsgarden",
+     "hot": true
+    },
+    {
+     "name": "メガミデバイス デザイアメイデン レイダー シュガーグレイズ コトブキヤ【12月予約】",
+     "price": 6750,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003885%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/20260728o05-1-1.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
     {
      "name": "全5種コンプリートセット 機動戦士ガンダム MOBILE SUIT ENSEMBLE 15 バンダイ 予約商品",
      "price": 6160,
@@ -764,7 +784,7 @@
      "is_new": true,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/wonder-depo/cabinet/wonderpic/systempic013/b08hy51rph-00.jpg?_ex=300x300",
      "shop": "ワンダーデポ",
-     "hot": false
+     "hot": true
     },
     {
      "name": "フレームアームズ・ガール ドゥルガーI〈Bunny Style -ホワイト-〉コトブキヤ【5月予約】",
@@ -781,7 +801,7 @@
      "price": 14800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00r6txn.kgoda06e.g00r6txn.kgodb801/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyellowsubmarine%2F4537807190666%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyellowsubmarine%2Fi%2F10187841%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yellowsubmarine/cabinet/pla1/4537807190666.jpg?_ex=300x300",
      "shop": "イエローサブマリン楽天市場店",
      "hot": false
@@ -791,7 +811,7 @@
      "price": 3960,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-rbt-9885%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13165934%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/473/toy-rbt-9885.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
@@ -801,7 +821,7 @@
      "price": 2870,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-gdm-7818%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13165935%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/473/toy-gdm-7818.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
@@ -811,7 +831,7 @@
      "price": 1930,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-rbt-9880%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13165905%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/473/toy-rbt-9880.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
@@ -821,28 +841,8 @@
      "price": 1680,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-gdm-7811%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13165907%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/473/toy-gdm-7811.jpg?_ex=300x300",
-     "shop": "あみあみ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "HG GUNDAM ROGUE ORBIT 新商品B プラモデル (仮称)[BANDAI SPIRITS]《05月予約》",
-     "price": 2870,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-gdm-7812%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13165916%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/473/toy-gdm-7812.jpg?_ex=300x300",
-     "shop": "あみあみ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "30MM 1/144 bEXM-40 ノヴァルヴ(高機動型) プラモデル[BANDAI SPIRITS]《04月予約》",
-     "price": 1670,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-rbt-9871%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13165891%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/473/toy-rbt-9871.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
     },
@@ -851,40 +851,40 @@
      "price": 4917,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qtxtn.kgoda7e1.g00qtxtn.kgodbc96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffestival-plus%2Fgng-sg-oks-153-1128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffestival-plus%2Fi%2F10074245%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "2027年6月",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/k-gangu16/gng-sg-oks-153-1128p.jpg?_ex=300x300",
      "shop": "フェスティバルプラザPLUS",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【予約品 2027年6月発売予定】 バンダイ 機動戦士ガンダム グミ 12個装入 代引・後払い決済不可 沖縄・離島発送不可{ 食玩 景品玩具 ガンダム フィギュア }{ おもちゃ 食玩 コレクション おかし }302[26K28]",
      "price": 4158,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00psiin.kgoda5d9.g00psiin.kgodb335/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffestival-plaza%2Fgng-sg-oks-153-1128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffestival-plaza%2Fi%2F10069139%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "2027年6月",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plaza/cabinet/k-gangu16/gng-sg-oks-153-1128.jpg?_ex=300x300",
      "shop": "フェスティバルプラザ",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【予約品 2027年5月発売予定】 バンダイ MOBILITY JOINT GUNDAM VOL．14 ( 10個装入 ) 代引・後払い決済不可 沖縄・離島発送不可{ おもちゃ 食玩 コレクション おかし }{ 食玩 景品玩具 ガンダム フィギュア プラモデル }302[26K28] 送料無料",
      "price": 8756,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qtxtn.kgoda7e1.g00qtxtn.kgodbc96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffestival-plus%2Fgng-sg-oks-789-1128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffestival-plus%2Fi%2F10074268%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "2027年5月",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/k-gangu16/gng-sg-oks-789-1128p.jpg?_ex=300x300",
      "shop": "フェスティバルプラザPLUS",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【予約品 2027年5月発売予定】 バンダイ MOBILITY JOINT GUNDAM VOL．14 ( 10個装入 ) 代引・後払い決済不可 沖縄・離島発送不可{ 食玩 景品玩具 ガンダム フィギュア プラモデル }{ おもちゃ 食玩 コレクション おかし }302[26K28]",
      "price": 6732,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00psiin.kgoda5d9.g00psiin.kgodb335/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffestival-plaza%2Fgng-sg-oks-789-1128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffestival-plaza%2Fi%2F10069157%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "2027年5月",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plaza/cabinet/k-gangu16/gng-sg-oks-789-1128.jpg?_ex=300x300",
      "shop": "フェスティバルプラザ",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【10万Pバック!要エントリー11/30迄】【予約安心発送】[PTM] (再販) HG 1/144 R10 GAT-X370 レイダーガンダム 機動戦士ガンダムSEED(シード) プラモデル(2156408) バンダイスピリッツ(20261128)",
@@ -894,7 +894,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mediaworldkaitoriworld/cabinet/5005/5/cg50055964.jpg?_ex=300x300",
      "shop": "メディアワールド 販売&買取SHOP",
-     "hot": false
+     "hot": true
     }
    ]
   },
@@ -986,26 +986,6 @@
      "hot": false
     },
     {
-     "name": "【02/18発売★予約】[メール便OK]【新品】【NS2】彩京Memories［Switch2版］[予約品]",
-     "price": 6770,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pxein.kgodaad4.g00pxein.kgodbcfc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmachida%2F4589889291007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmachida%2Fi%2F10544359%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/machida/cabinet/img10970000/10976832.jpg?_ex=300x300",
-     "shop": "浅草マッハ!!",
-     "hot": false
-    },
-    {
-     "name": "【02/18発売★予約】【新品】【NS2】彩京Memories 特装版［Switch2版］[予約品]",
-     "price": 14460,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pxein.kgodaad4.g00pxein.kgodbcfc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmachida%2F4589889291014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmachida%2Fi%2F10544366%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/machida/cabinet/img10970000/10976831.jpg?_ex=300x300",
-     "shop": "浅草マッハ!!",
-     "hot": false
-    },
-    {
      "name": "【あみあみ限定版】Nintendo Switch ほの暮しの庭 amiamiパック（再販）[日本一ソフトウェア]《12月予約》",
      "price": 8440,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Fgame-0035445%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13163718%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
@@ -1038,11 +1018,31 @@
     {
      "name": "【早割予約販売】Nintendo Switch2 対応 ゲーミングキーボード マウス コンバーター マウスパッド 4点セット Switch PS4 PS3 Xbox フォートナイト マイクラ対応 TF200 TG.K1",
      "price": 4280,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tyran.kgodad51.g00tyran.kgodb5af/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselect-tgk%2Fa00009%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fselect-tgk%2Fi%2F10001653%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/select-tgk/cabinet/item0001/a00009.jpg?_ex=300x300",
+     "shop": "SELECT SHOP TGK楽天市場店",
+     "hot": false
+    },
+    {
+     "name": "【早割予約販売】Nintendo Switch2 対応 ゲーミングキーボード マウス コンバーター マウスパッド 4点セット Switch PS4 PS3 Xbox フォートナイト マイクラ対応 TF200 TG.K1",
+     "price": 4280,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qafrn.kgodad73.g00qafrn.kgodb3d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftougenn%2Fa00009%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftougenn%2Fi%2F10089921%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tougenn/cabinet/item0001/a00009.jpg?_ex=300x300",
      "shop": "Switchゲーミング品 近未来SHOP",
+     "hot": false
+    },
+    {
+     "name": "【送料無料】〔予約〕スプラトゥーン レイダース イカすアートブック／ファミ通書籍編集部",
+     "price": 3960,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00rk0pn.kgoda4b9.g00rk0pn.kgodb707/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookfan%2Fbk-4040900650%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookfan%2Fi%2F13177525%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bookfan/cabinet/01223/bk4040900650.jpg?_ex=300x300",
+     "shop": "bookfan 2号店 楽天市場店",
      "hot": false
     }
    ]
@@ -1052,14 +1052,14 @@
    "icon": "💿",
    "tag": "#アニメ",
    "slug": "anime-bd",
-   "new_count": 3,
+   "new_count": 0,
    "items": [
     {
      "name": "【特典】BD 生徒会にも穴はある！ 1 古都吹寿子抱き枕カバー付き特装版 (Blu-ray Disc)[アニプレックス]【送料無料】《12月予約》",
      "price": 20900,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Fmed-dvd2-61013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13119529%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/pb/2026/373/med-dvd2-61013.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
@@ -1069,7 +1069,7 @@
      "price": 6600,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Fmed-cd2-50711%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13159147%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/463/med-cd2-50711.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
@@ -1079,7 +1079,7 @@
      "price": 3900,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Fmed-cd2-51367%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13173320%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/482/med-cd2-51367.jpg?_ex=300x300",
      "shop": "あみあみ 楽天市場店",
      "hot": true
@@ -1201,11 +1201,11 @@
    "icon": "🦸",
    "tag": "#仮面ライダー",
    "slug": "tokusatsu",
-   "new_count": 3,
+   "new_count": 1,
    "items": [
     {
      "name": "【予約受付中】仮面ライダーマイス GPライダーエグズ03 全6種コンプリートセット MY-TH ライダーエグズ シードエグズ トンボ ウィザード ゴースト G3 バース マッハ 仮面ライダー グッズ おもちゃ バンダイ ガシャポン ガチャガチャ",
-     "price": 7660,
+     "price": 7650,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nyn.kgodac50.g00u7nyn.kgodb4a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmltrading%2F4582770139204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmltrading%2Fi%2F10001489%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
      "is_new": true,
@@ -1218,20 +1218,20 @@
      "price": 7700,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qtxtn.kgoda7e1.g00qtxtn.kgodbc96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffestival-plus%2Fgng-sg-oks-220-1128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffestival-plus%2Fi%2F10074248%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "2027年3月",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/k-gangu16/gng-sg-oks-220-1128.jpg?_ex=300x300",
      "shop": "フェスティバルプラザPLUS",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【予約品 2027年3月発売予定】 バンダイ CONVERGE MOTION ウルトラマン 16 ( 10個装入 ) 代引・後払い決済不可 沖縄・離島発送不可{ 食玩 景品玩具 60周年 ソフビ フィギュア 人形 マスコット }{ おもちゃ 食玩 コレクション おかし }302[26K28]",
      "price": 6831,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00psiin.kgoda5d9.g00psiin.kgodb335/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffestival-plaza%2Fgng-sg-oks-220-1128%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffestival-plaza%2Fi%2F10069135%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "2027年3月",
-     "is_new": true,
+     "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plaza/cabinet/k-gangu16/gng-sg-oks-220-1128.jpg?_ex=300x300",
      "shop": "フェスティバルプラザ",
-     "hot": false
+     "hot": true
     },
     {
      "name": "2026年11月28日発売 予約 SUPER BEST 変身ベルト DXホッパーゼクター 仮面ライダーカブト BANDAI バンダイ",
@@ -1241,7 +1241,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/konhouse/cabinet/compass1795648952.jpg?_ex=300x300",
      "shop": "コンハウス 楽天市場店",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【2027年3月発売 予約商品】【BOX】CONVERGE MOTION ウルトラマン16 10個入り（食玩）",
@@ -1271,7 +1271,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/alice00/cabinet/image9/9nrdv6340-00_1.jpg?_ex=300x300",
      "shop": "インポートショップ アリス",
-     "hot": false
+     "hot": true
     },
     {
      "name": "予約特典「限定ライドケミートレカ」&購入特典「おかしな宝箱」付！仮面ライダーガヴ DX変身ベルトガヴ バンダイ おもちゃ プレゼント グッズ 誕生日 LEDが発光&変身音が発動！",
@@ -1281,7 +1281,7 @@
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobido/cabinet/08982934/10230457/imgrc0091596769.jpg?_ex=300x300",
      "shop": "トイストア コービドー",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【2027年1月発売 予約商品】【BOX】プリキュア ふわキュアマスコット 10個入り（食玩）",
@@ -1302,6 +1302,16 @@
    "slug": "train-model",
    "new_count": 0,
    "items": [
+    {
+     "name": "【予約 2027年5月予定】TOMIX トミックス 97265 JR 223系0番代 4両増結セットB Nゲージ 鉄道模型 関空快速 紀州路快速 阪和線 2500番代混成編成 モハ223-2500(T) 動力なし TNカプラー ヘッドライト テールライト 前面表示点灯 車番転写シート 97263 基本セットB",
+     "price": 11990,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51806-04%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000869%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51806-04_1.jpg?_ex=300x300",
+     "shop": "モダンリヴ楽天市場店",
+     "hot": false
+    },
     {
      "name": "【予約 2027年5月予定】TOMIX トミックス 97653 JR 115系300番代 小山電車区 7両基本セットA Nゲージ 鉄道模型 ハイグレード HG ロングシート改造車 11両 15両編成再現 97654 97655 対応 TNカプラー フライホイール付動力 運行番号表示 車番転写シート 前面表示点灯",
      "price": 24524,
@@ -1329,16 +1339,6 @@
      "release": "",
      "is_new": false,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51806-02_1.jpg?_ex=300x300",
-     "shop": "モダンリヴ楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "【予約 2027年5月予定】TOMIX トミックス 97265 JR 223系0番代 4両増結セットB Nゲージ 鉄道模型 関空快速 紀州路快速 阪和線 2500番代混成編成 モハ223-2500(T) 動力なし TNカプラー ヘッドライト テールライト 前面表示点灯 車番転写シート 97263 基本セットB",
-     "price": 11990,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51806-04%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000869%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51806-04_1.jpg?_ex=300x300",
      "shop": "モダンリヴ楽天市場店",
      "hot": false
     },
@@ -1393,6 +1393,26 @@
      "hot": false
     },
     {
+     "name": "【予約 2027年5月予定】TOMIX トミックス HO-2538 JR EH500形 1次形 プレステージモデル HOゲージ 鉄道模型 1/80 16.5mm 金太郎 JR貨物 交直流電気機関車 金属製手すり装着済み 仙貨 EH500-1 EH500-2 車番選択式 ケイディーカプラー ドローバー フライホイール付動力",
+     "price": 71001,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51815%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000885%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51815_1.jpg?_ex=300x300",
+     "shop": "モダンリヴ楽天市場店",
+     "hot": false
+    },
+    {
+     "name": "【予約 2027年5月予定】TOMIX トミックス HO-2539 JR EH500形 3次形 増備型 仙台総合鉄道部 プレステージモデル HOゲージ 鉄道模型 1/80 16.5mm 金太郎 金属製手すり装着済み 仙貨 EH500-73 74 77 79 80 81 車番選択式 ケイディーカプラー ドローバー フライホイール付動力",
+     "price": 71001,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51816%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000887%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51816_1.jpg?_ex=300x300",
+     "shop": "モダンリヴ楽天市場店",
+     "hot": false
+    },
+    {
      "name": "【予約 2027年5月予定】TOMIX トミックス HO-2540 JR EH500形 3次形 増備型 門司機関区 プレステージモデル HOゲージ 鉄道模型 1/80 16.5mm 金太郎 金属製手すり装着済み 門 EH500-67 68 69 70 72 メタル転写シート ケイディーカプラー ドローバー フライホイール付動力",
      "price": 71001,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000886%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
@@ -1421,26 +1441,6 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51814_1.jpg?_ex=300x300",
      "shop": "モダンリヴ楽天市場店",
      "hot": false
-    },
-    {
-     "name": "【予約 2027年5月予定】TOMIX トミックス HO-2539 JR EH500形 3次形 増備型 仙台総合鉄道部 プレステージモデル HOゲージ 鉄道模型 1/80 16.5mm 金太郎 金属製手すり装着済み 仙貨 EH500-73 74 77 79 80 81 車番選択式 ケイディーカプラー ドローバー フライホイール付動力",
-     "price": 71001,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51816%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000887%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51816_1.jpg?_ex=300x300",
-     "shop": "モダンリヴ楽天市場店",
-     "hot": false
-    },
-    {
-     "name": "【予約 2027年5月予定】TOMIX トミックス HO-2538 JR EH500形 1次形 プレステージモデル HOゲージ 鉄道模型 1/80 16.5mm 金太郎 JR貨物 交直流電気機関車 金属製手すり装着済み 仙貨 EH500-1 EH500-2 車番選択式 ケイディーカプラー ドローバー フライホイール付動力",
-     "price": 71001,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9vtmt51815%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000885%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9vtmt51815_1.jpg?_ex=300x300",
-     "shop": "モダンリヴ楽天市場店",
-     "hot": false
     }
    ]
   },
@@ -1452,24 +1452,24 @@
    "new_count": 2,
    "items": [
     {
-     "name": "ミニカー　1/18　メルセデスベンツ SL63 AMG 　ブルー色　 2021 Mercedes-Benz SL63 AMG　I-SCALE【限定予約商品】",
-     "price": 129000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00rcepn.kgoda3a1.g00rcepn.kgodb437/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhottoys%2F1000106910%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhottoys%2Fi%2F10008809%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
+     "name": "【4月発売予定】 トミカキーホルダー 緊急出動!現場へ向かう車両編 【全6種セット】 ※仮予約※",
+     "price": 2000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00qgixn.kgoda7fb.g00qgixn.kgodb0cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faromacoffee%2Ftt-4904790915673%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faromacoffee%2Fi%2F10059159%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "4月",
      "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hottoys/cabinet/14084643/imgrc0113225493.jpg?_ex=300x300",
-     "shop": "HOTTOYS ホットトイズ",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/imgrc0073663535.gif?_ex=300x300",
+     "shop": "A-TOYS 楽天市場店",
      "hot": false
     },
     {
-     "name": "ミニカー　1/12巨大サイズ　メルセデスベンツ GT63 AMG 　白色　 2026 Mercedes-Benz AMG GT63　NZG【限定予約商品】",
-     "price": 259000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00rcepn.kgoda3a1.g00rcepn.kgodb437/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhottoys%2F1000106909%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhottoys%2Fi%2F10008808%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "name": "トミカ キーホルダー 緊急出動 現場へ向かう車両編 全4種セット 4月予約 タカラトミーアーツ ガチャポン ガチャガチャ コンプリート",
+     "price": 1750,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00rbqin.kgoda317.g00rbqin.kgodb7ca/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-yuyou%2Fg270422s01t%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-yuyou%2Fi%2F10222655%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
      "release": "",
      "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hottoys/cabinet/14084643/imgrc0113225387.jpg?_ex=300x300",
-     "shop": "HOTTOYS ホットトイズ",
-     "hot": false
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-yuyou/cabinet/yoyaku/000000.jpg?_ex=300x300",
+     "shop": "遊you 楽天市場店",
+     "hot": true
     },
     {
      "name": "進撃の巨人 Ani-Art 第5弾 グリッター缶バッジ2個セット ミカサ【予約 再販 3月上旬 発売予定】",
@@ -1542,16 +1542,6 @@
      "hot": true
     },
     {
-     "name": "トミカリミテッド ヴィンテージ LV-N385a 日産 180SX Type X (銀)1997年式[トミーテック]《12月予約》",
-     "price": 3080,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr6bn.kgoda83b.g00pr6bn.kgodb6df/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Famiami%2Ftoy-scl3-99213%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Famiami%2Fi%2F13074343%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "",
-     "is_new": false,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/283/toy-scl3-99213.jpg?_ex=300x300",
-     "shop": "あみあみ 楽天市場店",
-     "hot": true
-    },
-    {
      "name": "【予約2027年6月予定】MINI GT ミニGT KHMG328 1/64 Chevrolet Camaro KAIDO KATSU 右ハンドル シボレー カマロ カイドーカツ KAIDO HOUSE カイドーハウス JUN IMAI ピンク ダイキャスト製 完成品 ミニカー リアハッチ開閉 ツインターボV8エンジン再現 カスタムカー",
      "price": 3690,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00usvcn.kgoda5b7.g00usvcn.kgodbe3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodernrive%2F9nrdv6422-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodernrive%2Fi%2F10000864%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
@@ -1590,6 +1580,16 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/modernrive/cabinet/image9/9nrdv6419-00_1.jpg?_ex=300x300",
      "shop": "モダンリヴ楽天市場店",
      "hot": false
+    },
+    {
+     "name": "【ふるさと納税】 準 贈答用 ポンカン 5kg 矢野青果 みかん 先行予約 柑橘 果物 くだもの フルーツ ぽんかん 濃厚 甘い 甘味 蜜柑 美味しい 準贈答用 贈答品 贈答 ギフト プレゼント ミカン 愛媛みかん 愛媛県産みかん 産地直送 数量限定 国産 愛媛 宇和島 B012-171007",
+     "price": 12000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2fzn.kgoda1e3.g00u2fzn.kgodb080/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff382035-uwajima%2Fb010-171007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff382035-uwajima%2Fi%2F10000805%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": false,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f382035-uwajima/cabinet/10210633/b012-171007_r_01.jpg?_ex=300x300",
+     "shop": "愛媛県宇和島市",
+     "hot": false
     }
    ]
   },
@@ -1601,6 +1601,106 @@
    "new_count": 14,
    "items": [
     {
+     "name": "再販「青春ブタ野郎」シリーズ アクリルスタンド デザイン06(牧之原翔子/サマーチェックver.)【描き下ろし】ライセンスエージェント【1月予約】",
+     "price": 1650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r035%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003899%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/4571482572645.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販「青春ブタ野郎」シリーズ アクリルスタンド デザイン05(梓川花楓/サマーチェックver.)【描き下ろし】ライセンスエージェント【1月予約】",
+     "price": 1650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r034%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003898%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/4571482572638.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販「青春ブタ野郎」シリーズ アクリルスタンド デザイン04(豊浜のどか/サマーチェックver.)【描き下ろし】ライセンスエージェント【1月予約】",
+     "price": 1650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r033%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003897%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/4571482572621.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販「青春ブタ野郎」シリーズ アクリルスタンド デザイン03(双葉理央/サマーチェックver.)【描き下ろし】ライセンスエージェント【1月予約】",
+     "price": 1650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r032%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003896%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/4571482572614.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販「青春ブタ野郎」シリーズ アクリルスタンド デザイン02(古賀朋絵/サマーチェックver.)【描き下ろし】ライセンスエージェント【1月予約】",
+     "price": 1650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r031%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003895%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/4571482572607.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販「青春ブタ野郎」シリーズ アクリルスタンド デザイン01(桜島麻衣/サマーチェックver.)【描き下ろし】ライセンスエージェント【1月予約】",
+     "price": 1650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r030%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003894%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/4571482572591.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "アクリルスタンド バディコレ ヒプノシスマイク -Division Rap Battle- アニマルパーカーコレクション 6個入りBOX メガハウス【4月予約】",
+     "price": 4980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r027%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003890%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129166224.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "缶バッジ バディコレ ヒプノシスマイク -Division Rap Battle- アニマルパーカーコレクション Vol.2 9個入りBOX メガハウス【4月予約】",
+     "price": 4750,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003893%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129167493.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "缶バッジ バディコレ ヒプノシスマイク -Division Rap Battle- アニマルパーカーコレクション Vol.1 9個入りBOX メガハウス【4月予約】",
+     "price": 4750,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r028%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003891%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129167197.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
+     "name": "再販 MEGA CAT PROJECT NARUTO-ナルト- 疾風伝 ニャルト！ 缶バッジコレクション 2 16個入りBOX メガハウス【4月予約】",
+     "price": 7350,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugbn.kgoda09b.g00uugbn.kgodb8f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobbygarage%2F20261129r023%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobbygarage%2Fi%2F10003886%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
+     "release": "",
+     "is_new": true,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbygarage/cabinet/12868315/13365454/14192732/imgrc0129164163.jpg?_ex=300x300",
+     "shop": "ホビーガレージ 楽天市場店",
+     "hot": true
+    },
+    {
      "name": "【予約2026/12/21発売】バンダイ Disney Characters 刺繍缶バッジビスケット3 12個 BOX買い 食玩 大人買い 虎S (予約)2026/12/21より順次発送",
      "price": 7880,
      "url": "https://hb.afl.rakuten.co.jp/hgc/g00qo2rn.kgodaef0.g00qo2rn.kgodbd74/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikaman%2F954294-12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikaman%2Fi%2F10049368%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
@@ -1608,7 +1708,7 @@
      "is_new": true,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/rakuten50/954294-12.jpg?_ex=300x300",
      "shop": "お酒の専門店 リカマン楽天市場店",
-     "hot": false
+     "hot": true
     },
     {
      "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』にいてんごアクリルスタンド フラワーVer. アルベルト グッズ 【2027年3月発売予定】",
@@ -1637,106 +1737,6 @@
      "release": "2027年3月",
      "is_new": true,
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/ad319d8d532bdd73.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』にいてんごアクリルスタンド フラワーVer. オクジー グッズ 【2027年3月発売予定】",
-     "price": 2157,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097572%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041135%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/3a8712189e372f4b.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』にいてんごアクリルスタンド フラワーVer. フベルト グッズ 【2027年3月発売予定】",
-     "price": 2157,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097571%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041134%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/d17cf659986aa21d.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』にいてんごアクリルスタンド フラワーVer. ノヴァク グッズ 【2027年3月発売予定】",
-     "price": 2157,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097570%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041133%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/5b3a7fb5e40de092.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』にいてんごアクリルスタンド フラワーVer. ラファウ グッズ 【2027年3月発売予定】",
-     "price": 2157,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097569%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041132%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/349a160c74720fb5.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』アクリルスタンド フラワーVer. ヨレンタ グッズ 【2027年3月発売予定】",
-     "price": 2455,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097566%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041129%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/731190cc9d55b82e.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』アクリルスタンド フラワーVer. バデーニ グッズ 【2027年3月発売予定】",
-     "price": 2455,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097565%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041128%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/d4bba33aeede5499.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』アクリルスタンド フラワーVer. オクジー グッズ 【2027年3月発売予定】",
-     "price": 2455,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097564%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041127%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/aac89537743022d4.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』アクリルスタンド フラワーVer. フベルト グッズ 【2027年3月発売予定】",
-     "price": 2455,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097563%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041126%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/3f1df075ab222720.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 KADOKAWA アニメ『チ。ー地球の運動についてー』アクリルスタンド フラワーVer. ラファウ グッズ 【2027年3月発売予定】",
-     "price": 2455,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097562%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10041125%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年3月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/d0044e2be9d2379d.jpg?_ex=300x300",
-     "shop": "セプライ 楽天市場店",
-     "hot": true
-    },
-    {
-     "name": "【予約】 メディコス・エンタテインメント TVアニメ『SAKAMOTO DAYS』 トレーディング アクリルスタンド 単品 グッズ 【2027年2月発売予定】",
-     "price": 1613,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00ukphn.kgoda809.g00ukphn.kgodb622/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsepply%2Fsp-0000097406%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsepply%2Fi%2F10040969%2F&rafcid=wsc_i_is_727925b7-ddc1-4c2c-a01f-977f41c84cec",
-     "release": "2027年2月",
-     "is_new": true,
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sepply/cabinet/po_110/ba216227060f1fa2.jpg?_ex=300x300",
      "shop": "セプライ 楽天市場店",
      "hot": true
     }
